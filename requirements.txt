@@ -1,0 +1,2 @@
+# randcontent uses only the Python standard library.
+# This file is intentionally free of third-party packages.

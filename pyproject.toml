@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "randcontent"
+version = "0.1.0"
+description = "Generate random names, short text snippets, and simple data samples from the command line."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+randcontent = "randcontent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["randcontent*"]
